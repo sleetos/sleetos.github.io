@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#090b10"/>
+  <g transform="translate(64,64)" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g stroke-width="4.4">
+      <line x1="0" y1="0" x2="0" y2="-46"/>
+      <line x1="0" y1="0" x2="39.84" y2="-23"/>
+      <line x1="0" y1="0" x2="39.84" y2="23"/>
+      <line x1="0" y1="0" x2="0" y2="46"/>
+      <line x1="0" y1="0" x2="-39.84" y2="23"/>
+      <line x1="0" y1="0" x2="-39.84" y2="-23"/>
+    </g>
+    <g stroke-width="3.6">
+      <path d="M 0,-28.52 L 7.69,-38.86 M 0,-28.52 L -7.69,-38.86"/>
+      <path d="M 24.7,-14.26 L 37.5,-12.77 M 24.7,-14.26 L 29.81,-26.09"/>
+      <path d="M 24.7,14.26 L 29.81,26.09 M 24.7,14.26 L 37.5,12.77"/>
+      <path d="M 0,28.52 L -7.69,38.86 M 0,28.52 L 7.69,38.86"/>
+      <path d="M -24.7,14.26 L -37.5,12.77 M -24.7,14.26 L -29.81,26.09"/>
+      <path d="M -24.7,-14.26 L -29.81,-26.09 M -24.7,-14.26 L -37.5,-12.77"/>
+    </g>
+    <polygon points="7.57,-4.37 7.57,4.37 0,8.74 -7.57,4.37 -7.57,-4.37 0,-8.74" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>
