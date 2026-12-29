@@ -3,178 +3,302 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SleetOS — Скоро релиз</title>
-  <style>
-    :root {
-      --bg: #0b0e14;
-      --card: rgba(20, 26, 38, 0.78);
-      --border: rgba(255, 255, 255, 0.08);
-      --accent: #3b82f6;
-      --accent-glow: rgba(59, 130, 246, 0.35);
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      min-height: 100vh;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.16), transparent 40%),
-        radial-gradient(circle at 80% 80%, rgba(99, 102, 241, 0.14), transparent 40%),
-        var(--bg);
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-
-    .card {
-      width: 100%;
-      max-width: 640px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 40px 32px;
-      backdrop-filter: blur(14px);
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
-      text-align: center;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 13px;
-      font-weight: 600;
-      color: #93c5fd;
-      background: rgba(59, 130, 246, 0.14);
-      border: 1px solid rgba(59, 130, 246, 0.3);
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 24px;
-    }
-
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #3b82f6;
-      box-shadow: 0 0 10px var(--accent);
-    }
-
-    h1 {
-      font-size: clamp(36px, 6vw, 52px);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 12px;
-    }
-
-    h1 span {
-      background: linear-gradient(90deg, #60a5fa, #818cf8);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    p.subtitle {
-      color: var(--muted);
-      font-size: 16px;
-      line-height: 1.6;
-      margin-bottom: 28px;
-    }
-
-    .features {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 32px;
-    }
-
-    .chip {
-      font-size: 13px;
-      color: #cbd5e1;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border);
-      padding: 7px 13px;
-      border-radius: 10px;
-    }
-
-    .actions {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-block;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 15px;
-      padding: 12px 22px;
-      border-radius: 12px;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.92;
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-      box-shadow: 0 8px 24px var(--accent-glow);
-    }
-
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    footer {
-      margin-top: 28px;
-      font-size: 13px;
-      color: #64748b;
-    }
-  </style>
+  <title>SleetOS — Minimalist Arch Linux + KDE Plasma 6</title>
+  <meta name="description" content="SleetOS 2.9.1 Frostbite — minimalist Arch Linux & KDE Plasma 6 (Wayland) operating system with NVIDIA RTX 50-Series support, graphical Dual-Boot installer, and Wine 11." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="card">
-    <div class="badge">
-      <span class="dot"></span>
-      v2.9.1 • В разработке
-    </div>
+  <div class="ambient" aria-hidden="true"></div>
 
-    <h1><span>SleetOS</span></h1>
-    <p class="subtitle">
-      Игровая операционная система на базе Arch Linux, вдохновлённая SteamOS и созданная для обычных ПК. Сайт скоро запустится.
-    </p>
+  <!-- Navigation -->
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a href="#top" class="brand" aria-label="SleetOS Home">
+        <svg class="brand-mark" viewBox="0 0 128 128" width="24" height="24" aria-hidden="true">
+          <g transform="translate(64,64)" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <g stroke-width="5.2">
+              <line x1="0" y1="0" x2="0" y2="-48"/>
+              <line x1="0" y1="0" x2="41.57" y2="-24"/>
+              <line x1="0" y1="0" x2="41.57" y2="24"/>
+              <line x1="0" y1="0" x2="0" y2="48"/>
+              <line x1="0" y1="0" x2="-41.57" y2="24"/>
+              <line x1="0" y1="0" x2="-41.57" y2="-24"/>
+            </g>
+            <g stroke-width="4.2">
+              <path d="M 0,-29.76 L 8.03,-40.55 M 0,-29.76 L -8.03,-40.55"/>
+              <path d="M 25.77,-14.88 L 39.13,-13.32 M 25.77,-14.88 L 31.11,-27.23"/>
+              <path d="M 25.77,14.88 L 31.11,27.23 M 25.77,14.88 L 39.13,13.32"/>
+              <path d="M 0,29.76 L -8.03,40.55 M 0,29.76 L 8.03,40.55"/>
+              <path d="M -25.77,14.88 L -39.13,13.32 M -25.77,14.88 L -31.11,27.23"/>
+              <path d="M -25.77,-14.88 L -31.11,-27.23 M -25.77,-14.88 L -39.13,-13.32"/>
+            </g>
+            <polygon points="7.9,-4.56 7.9,4.56 0,9.12 -7.9,4.56 -7.9,-4.56 0,-9.12" fill="currentColor" stroke="none"/>
+          </g>
+        </svg>
+        <span class="brand-name">SleetOS</span>
+      </a>
 
-    <div class="features">
-      <span class="chip">KDE Plasma 6</span>
-      <span class="chip">Steam &amp; Proton</span>
-      <span class="chip">Sober</span>
-      <span class="chip">Wine</span>
-      <span class="chip">VS Code</span>
-      <span class="chip">~2 ГБ ОЗУ</span>
-    </div>
+      <div class="nav-links">
+        <a href="#features" data-i18n="nav_features">Возможности</a>
+        <a href="#preview" data-i18n="nav_preview">Интерфейс</a>
+        <a href="#specs" data-i18n="nav_specs">Система</a>
+        <a href="#download" data-i18n="nav_download">Скачать</a>
+      </div>
 
-    <div class="actions">
-      <a class="btn btn-primary" href="https://github.com/Archipyz" target="_blank" rel="noopener">GitHub</a>
-    </div>
+      <div class="nav-actions">
+        <button id="lang-toggle" class="lang-pill" type="button" aria-label="Switch language">EN</button>
+        <a href="#download" class="btn btn-sm btn-white" data-i18n="nav_get">Скачать ISO</a>
+      </div>
+    </nav>
+  </header>
 
-    <footer>
-      © 2026 SleetOS • by PanzerTankist
-    </footer>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="release-pill">
+        <span class="dot"></span>
+        <span>v2.9.1 Frostbite</span>
+        <span class="sep">·</span>
+        <span>Arch Linux + KDE Plasma 6</span>
+      </div>
+
+      <div class="hero-emblem" aria-hidden="true">
+        <svg viewBox="0 0 128 128" width="76" height="76">
+          <g transform="translate(64,64)" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <g stroke-width="4.4">
+              <line x1="0" y1="0" x2="0" y2="-46"/>
+              <line x1="0" y1="0" x2="39.84" y2="-23"/>
+              <line x1="0" y1="0" x2="39.84" y2="23"/>
+              <line x1="0" y1="0" x2="0" y2="46"/>
+              <line x1="0" y1="0" x2="-39.84" y2="23"/>
+              <line x1="0" y1="0" x2="-39.84" y2="-23"/>
+            </g>
+            <g stroke-width="3.6">
+              <path d="M 0,-28.52 L 7.69,-38.86 M 0,-28.52 L -7.69,-38.86"/>
+              <path d="M 24.7,-14.26 L 37.5,-12.77 M 24.7,-14.26 L 29.81,-26.09"/>
+              <path d="M 24.7,14.26 L 29.81,26.09 M 24.7,14.26 L 37.5,12.77"/>
+              <path d="M 0,28.52 L -7.69,38.86 M 0,28.52 L 7.69,38.86"/>
+              <path d="M -24.7,14.26 L -37.5,12.77 M -24.7,14.26 L -29.81,26.09"/>
+              <path d="M -24.7,-14.26 L -29.81,-26.09 M -24.7,-14.26 L -37.5,-12.77"/>
+            </g>
+            <polygon points="7.57,-4.37 7.57,4.37 0,8.74 -7.57,4.37 -7.57,-4.37 0,-8.74" fill="#ffffff" stroke="none"/>
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="hero-title" data-i18n="hero_title">Тихая мощь Arch Linux.</h1>
+      <p class="hero-sub" data-i18n="hero_sub">
+        Минималистичная операционная система на базе Arch Linux и KDE Plasma 6 (Wayland).
+        Готова к реальному железу, NVIDIA RTX 50-й серии, Dual-Boot с Windows 11 и играм прямо из коробки.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#download" class="btn btn-white" data-i18n="hero_download">Скачать SleetOS 2.9.1</a>
+        <a href="#verify" class="btn btn-ghost" data-i18n="hero_verify">SHA-256 и GPG</a>
+      </div>
+
+      <div class="hero-meta">
+        <span>x86_64</span>
+        <span class="sep">·</span>
+        <span>6.46 GB ISO</span>
+        <span class="sep">·</span>
+        <span>UEFI / BIOS / Ventoy</span>
+        <span class="sep">·</span>
+        <span>Live: <code>sleet / sleet</code></span>
+      </div>
+    </section>
+
+    <!-- Screenshot Preview -->
+    <section id="preview" class="section container reveal">
+      <div class="preview-header">
+        <div class="tabs" role="tablist" aria-label="SleetOS Screenshots">
+          <button class="tab active" data-shot="sddm" role="tab" aria-selected="true" data-i18n="tab_sddm">Экран входа (SDDM)</button>
+          <button class="tab" data-shot="desktop" role="tab" aria-selected="false" data-i18n="tab_desktop">Рабочий стол (Plasma 6)</button>
+        </div>
+        <span class="preview-hint" data-i18n="preview_hint">Нажмите на скриншот, чтобы увеличить</span>
+      </div>
+
+      <figure class="frame" id="shot-frame">
+        <img id="shot-img" src="assets/sddm.png" alt="SleetOS Frosted SDDM Login Screen" loading="eager" />
+        <figcaption class="frame-caption" id="shot-caption" data-i18n="cap_sddm">
+          Кастомная тема SDDM на Qt6 Wayland: размытый фон, матовое стекло, выбор раскладки и сессии.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Features Bento -->
+    <section id="features" class="section container reveal">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="feat_eyebrow">Философия</p>
+        <h2 class="section-title" data-i18n="feat_title">Всё нужное. Ничего лишнего.</h2>
+      </div>
+
+      <div class="bento">
+        <article class="card">
+          <div class="card-index">01</div>
+          <h3 data-i18n="f1_title">Wayland и RTX 50-Series</h3>
+          <p data-i18n="f1_desc">
+            Открытый модуль <code>nvidia-open</code>, ранний KMS, тихий Plymouth и SDDM на <code>kwin_wayland</code> — мгновенный старт без чёрных экранов.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-index">02</div>
+          <h3 data-i18n="f2_title">Графический Dual-Boot установщик</h3>
+          <p data-i18n="f2_desc">
+            Собственный Qt6-мастер установки: сам находит неразмеченное место рядом с Windows 11, настраивает GRUB, <code>os-prober</code> и swapfile.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-index">03</div>
+          <h3 data-i18n="f3_title">Sleet Center</h3>
+          <p data-i18n="f3_desc">
+            Минималистичный центр управления: темы Dark / Nordic Light, 4 фирменных обоев, живые CPU/RAM/Disk, обновления и приложения в 1 клик.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-index">04</div>
+          <h3 data-i18n="f4_title">Игры и программы Windows</h3>
+          <p data-i18n="f4_desc">
+            Wine 11 (WoW64 + <code>ntsync</code>), Steam, ProtonUp-Qt, Flatpak (Flathub) и AUR (<code>yay</code>) уже настроены из коробки.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-index">05</div>
+          <h3 data-i18n="f5_title">Снимки и Secure Boot</h3>
+          <p data-i18n="f5_desc">
+            Встроенный Timeshift для резервных копий системы и полная совместимость с UEFI Secure Boot через <code>sbctl</code>.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-index">06</div>
+          <h3 data-i18n="f6_title">Чистая эстетика</h3>
+          <p data-i18n="f6_desc">
+            Чисто-белый брендинг, курсор Bibata, шрифт JetBrainsMono Nerd Font, промпт Starship, полупрозрачный Konsole и ноль телеметрии.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- System Specs Terminal -->
+    <section id="specs" class="section container reveal">
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="t-dots"><i></i><i></i><i></i></span>
+          <span class="t-title">sleet@sleetos — fastfetch</span>
+          <span class="t-spacer"></span>
+        </div>
+        <div class="terminal-body">
+          <pre class="ascii" aria-hidden="true">        *
+      \ | /
+    *-- * --*
+      / | \
+        *
+     SleetOS</pre>
+          <dl class="spec-list">
+            <div><dt>OS</dt><dd>SleetOS 2.9.1 (Frostbite) x86_64</dd></div>
+            <div><dt>Base</dt><dd>Arch Linux Rolling Release</dd></div>
+            <div><dt>DE</dt><dd>KDE Plasma 6 (Wayland)</dd></div>
+            <div><dt>Graphics</dt><dd>nvidia-open (RTX 50-Series) · Mesa Vulkan · egl-wayland</dd></div>
+            <div><dt>Packages</dt><dd>pacman · yay (AUR) · Flatpak (Flathub) · Wine 11</dd></div>
+            <div><dt>Boot</dt><dd>Hybrid UEFI + BIOS + Ventoy Live ISO · GRUB Dual-Boot</dd></div>
+            <div><dt>Live Login</dt><dd><code>sleet</code> / <code>sleet</code></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Verification -->
+    <section id="download" class="section container reveal">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="dl_eyebrow">Релиз</p>
+        <h2 class="section-title" data-i18n="dl_title">Скачать SleetOS 2.9.1</h2>
+      </div>
+
+      <div class="download-grid">
+        <div class="card card-download">
+          <div class="dl-top">
+            <div>
+              <h3 class="mono">SleetOS-2.9.1-x86_64.iso</h3>
+              <p class="dl-meta" data-i18n="dl_meta">Гибридный Live ISO · 6.46 ГБ · UEFI / BIOS / Ventoy</p>
+            </div>
+            <span class="badge">x86_64</span>
+          </div>
+
+          <p class="dl-desc" data-i18n="dl_desc">
+            Запишите образ на флешку через Ventoy, Rufus или BalenaEtcher — можно протестировать в Live-режиме без изменений диска или установить рядом с Windows 11.
+          </p>
+
+          <div class="dl-actions">
+            <a id="iso-download-btn" href="#download" class="btn btn-white" data-i18n="dl_btn">Скачать ISO (6.46 ГБ)</a>
+            <a href="assets/sha256sum.txt" download class="btn btn-ghost">sha256sum.txt</a>
+            <a href="assets/sha256sum.txt.sig" download class="btn btn-ghost">.sig</a>
+            <a href="assets/sleetos-release.asc" download class="btn btn-ghost">GPG Key</a>
+          </div>
+        </div>
+
+        <div id="verify" class="card card-verify">
+          <div class="verify-head">
+            <h3 data-i18n="ver_title">Проверка подлинности</h3>
+            <span class="badge badge-ok">GPG Signed</span>
+          </div>
+
+          <label class="hash-label">SHA-256</label>
+          <div class="copy-row">
+            <code id="sha256-code" class="hash-code">d3fb09f2f06c0c0f890d78bb54e7fbc781e6a82f2a6951a513124863ee0b8b27</code>
+            <button class="copy-btn" data-copy="d3fb09f2f06c0c0f890d78bb54e7fbc781e6a82f2a6951a513124863ee0b8b27" type="button" data-i18n="copy">Копировать</button>
+          </div>
+
+          <label class="hash-label" data-i18n="ver_cmd_label">Проверка через терминал</label>
+          <div class="copy-block">
+            <pre id="gpg-cmd">gpg --import sleetos-release.asc
+gpg --verify sha256sum.txt.sig sha256sum.txt
+sha256sum SleetOS-2.9.1-x86_64.iso</pre>
+            <button class="copy-btn" data-copy-target="gpg-cmd" type="button" data-i18n="copy">Копировать</button>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer container">
+    <div class="footer-left">
+      <span class="mono">SleetOS 2.9.1</span>
+      <span class="sep">·</span>
+      <span data-i18n="footer_text">Минимализм на базе Arch Linux и KDE Plasma 6</span>
+    </div>
+    <div class="footer-right">
+      <span data-i18n="footer_host">SleetOS · GitHub Pages</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close">×</button>
+    <img id="lightbox-img" src="" alt="SleetOS Fullscreen Preview" />
+  </div>
+
+  <!-- Download Mirror Notice Modal (shown only while ISO_DOWNLOAD_URL is not configured) -->
+  <div id="mirror-modal" class="modal" hidden aria-modal="true" role="dialog">
+    <div class="modal-card">
+      <h3 data-i18n="modal_title">Ссылка на ISO ещё не привязана</h3>
+      <p data-i18n="modal_body">
+        Загрузите <code>SleetOS-2.9.1-x86_64.iso</code> (6.46 ГБ) на зеркало (например, Hugging Face Dataset или SourceForge) и укажите прямую ссылку в константе <code>ISO_DOWNLOAD_URL</code> в файле <code>app.js</code>.
+      </p>
+      <div class="modal-actions">
+        <button id="modal-close" class="btn btn-white btn-sm" type="button" data-i18n="modal_ok">Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>
