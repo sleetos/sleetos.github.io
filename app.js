@@ -41,10 +41,7 @@ const I18N = {
     copy: "Копировать",
     copied: "Скопировано ✓",
     footer_text: "Минимализм на базе Arch Linux и KDE Plasma 6",
-    footer_host: "SleetOS · GitHub Pages",
-    modal_title: "Ссылка на ISO ещё не привязана",
-    modal_body: "Загрузите <code>SleetOS-2.9.1-x86_64.iso</code> (6.46 ГБ) на зеркало (например, Hugging Face Dataset или SourceForge) и укажите прямую ссылку в константе <code>ISO_DOWNLOAD_URL</code> в файле <code>app.js</code>.",
-    modal_ok: "Понятно"
+    footer_host: "SleetOS · GitHub Pages"
   },
   en: {
     nav_features: "Features",
@@ -85,10 +82,7 @@ const I18N = {
     copy: "Copy",
     copied: "Copied ✓",
     footer_text: "Minimalism built on Arch Linux & KDE Plasma 6",
-    footer_host: "SleetOS · GitHub Pages",
-    modal_title: "ISO download link not linked yet",
-    modal_body: "Upload <code>SleetOS-2.9.1-x86_64.iso</code> (6.46 GB) to a mirror (e.g. Hugging Face Dataset or SourceForge) and paste the direct URL into <code>ISO_DOWNLOAD_URL</code> in <code>app.js</code>.",
-    modal_ok: "Got it"
+    footer_host: "SleetOS · GitHub Pages"
   }
 };
 
@@ -99,7 +93,8 @@ const SHOTS = {
 
 function getSavedLang() {
   try {
-    return localStorage.getItem("sleetos_lang") || "en";
+    localStorage.removeItem("sleetos_lang");
+    return localStorage.getItem("sleetos_lang_v2") || "en";
   } catch {
     return "en";
   }
@@ -111,7 +106,7 @@ let currentShot = "sddm";
 function applyLang(lang) {
   currentLang = lang;
   try {
-    localStorage.setItem("sleetos_lang", lang);
+    localStorage.setItem("sleetos_lang_v2", lang);
   } catch {}
   document.documentElement.lang = lang;
   const dict = I18N[lang];
