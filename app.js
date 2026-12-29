@@ -1,6 +1,5 @@
-// Set your direct ISO download link for SleetOS-2.9.1-x86_64.iso here
-// (Note: GitHub Releases has a 2 GB file limit — Hugging Face Datasets, SourceForge, or Cloudflare R2 work great for 6.46 GB ISOs):
-const ISO_DOWNLOAD_URL = "";
+// Direct Hugging Face CDN download URL for SleetOS 2.9.1 ISO
+const ISO_DOWNLOAD_URL = "https://huggingface.co/datasets/SleetOS/iso/resolve/main/SleetOS-2.9.1-x86_64.iso?download=true";
 
 const I18N = {
   ru: {
@@ -100,9 +99,9 @@ const SHOTS = {
 
 function getSavedLang() {
   try {
-    return localStorage.getItem("sleetos_lang") || "ru";
+    return localStorage.getItem("sleetos_lang") || "en";
   } catch {
-    return "ru";
+    return "en";
   }
 }
 
@@ -181,28 +180,13 @@ lightbox?.addEventListener("click", (e) => {
 
 // ISO download button
 const isoBtn = document.getElementById("iso-download-btn");
-const mirrorModal = document.getElementById("mirror-modal");
-const modalClose = document.getElementById("modal-close");
-
-if (ISO_DOWNLOAD_URL) {
+if (isoBtn && ISO_DOWNLOAD_URL) {
   isoBtn.href = ISO_DOWNLOAD_URL;
-  isoBtn.setAttribute("download", "SleetOS-2.9.1-x86_64.iso");
-} else {
-  isoBtn?.addEventListener("click", (e) => {
-    e.preventDefault();
-    mirrorModal.hidden = false;
-  });
 }
-
-modalClose?.addEventListener("click", () => { mirrorModal.hidden = true; });
-mirrorModal?.addEventListener("click", (e) => {
-  if (e.target === mirrorModal) mirrorModal.hidden = true;
-});
 
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     closeLightbox();
-    mirrorModal.hidden = true;
   }
 });
 
