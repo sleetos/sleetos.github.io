@@ -7,10 +7,12 @@ const I18N = {
     nav_preview: "Интерфейс",
     nav_specs: "Система",
     nav_download: "Скачать",
+    nav_source: "Исходный код",
     nav_get: "Скачать ISO",
     hero_title: "Тихая мощь Arch Linux.",
     hero_sub: "Минималистичная операционная система на базе Arch Linux и KDE Plasma 6 (Wayland). Готова к реальному железу, NVIDIA RTX 50-й серии, Dual-Boot с Windows 11 и играм прямо из коробки.",
     hero_download: "Скачать SleetOS 2.9.1",
+    hero_source: "Исходный код (GitHub)",
     hero_verify: "SHA-256 и GPG",
     tab_sddm: "Экран входа (SDDM)",
     tab_desktop: "Рабочий стол (Plasma 6)",
@@ -36,22 +38,25 @@ const I18N = {
     dl_meta: "Гибридный Live ISO · 6.46 ГБ · UEFI / BIOS / Ventoy",
     dl_desc: "Запишите образ на флешку через Ventoy, Rufus или BalenaEtcher — можно протестировать в Live-режиме без изменений диска или установить рядом с Windows 11.",
     dl_btn: "Скачать ISO (6.46 ГБ)",
+    dl_source: "Исходный код",
     ver_title: "Проверка подлинности",
     ver_cmd_label: "Проверка через терминал",
     copy: "Копировать",
     copied: "Скопировано ✓",
     footer_text: "Минимализм на базе Arch Linux и KDE Plasma 6",
-    footer_host: "SleetOS · GitHub Pages"
+    footer_host: "Open Source · GitHub"
   },
   en: {
     nav_features: "Features",
     nav_preview: "Interface",
     nav_specs: "Specs",
     nav_download: "Download",
+    nav_source: "Source Code",
     nav_get: "Get ISO",
     hero_title: "The quiet power of Arch Linux.",
     hero_sub: "A minimalist desktop OS built on Arch Linux and KDE Plasma 6 (Wayland). Ready for real hardware, NVIDIA RTX 50-Series, Windows 11 Dual-Boot, and gaming out of the box.",
     hero_download: "Download SleetOS 2.9.1",
+    hero_source: "Source Code (GitHub)",
     hero_verify: "SHA-256 & GPG",
     tab_sddm: "Login Screen (SDDM)",
     tab_desktop: "Desktop (Plasma 6)",
@@ -77,12 +82,13 @@ const I18N = {
     dl_meta: "Hybrid Live ISO · 6.46 GB · UEFI / BIOS / Ventoy",
     dl_desc: "Drop the ISO onto Ventoy or flash with Rufus / BalenaEtcher — try the full Live desktop safely or install alongside Windows 11.",
     dl_btn: "Download ISO (6.46 GB)",
+    dl_source: "Source Code",
     ver_title: "Verify Integrity",
     ver_cmd_label: "Verify in terminal",
     copy: "Copy",
     copied: "Copied ✓",
     footer_text: "Minimalism built on Arch Linux & KDE Plasma 6",
-    footer_host: "SleetOS · GitHub Pages"
+    footer_host: "Open Source · GitHub"
   }
 };
 
