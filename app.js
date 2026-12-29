@@ -7,6 +7,7 @@ const I18N = {
     nav_preview: "Интерфейс",
     nav_specs: "Система",
     nav_download: "Скачать",
+    nav_support: "Поддержка",
     nav_source: "Исходный код",
     nav_get: "Скачать ISO",
     hero_title: "Тихая мощь Arch Linux.",
@@ -43,6 +44,10 @@ const I18N = {
     ver_cmd_label: "Проверка через терминал",
     copy: "Копировать",
     copied: "Скопировано ✓",
+    sup_eyebrow: "Поддержка и обратная связь",
+    sup_title: "Нашли баг или нужна помощь?",
+    sup_desc: "Сообщайте об ошибках, проблемах с железом и присылайте предложения на почту или в GitHub Issues.",
+    sup_issues: "GitHub Issues",
     footer_text: "Минимализм на базе Arch Linux и KDE Plasma 6",
     footer_host: "Open Source · GitHub"
   },
@@ -51,6 +56,7 @@ const I18N = {
     nav_preview: "Interface",
     nav_specs: "Specs",
     nav_download: "Download",
+    nav_support: "Support",
     nav_source: "Source Code",
     nav_get: "Get ISO",
     hero_title: "The quiet power of Arch Linux.",
@@ -87,6 +93,10 @@ const I18N = {
     ver_cmd_label: "Verify in terminal",
     copy: "Copy",
     copied: "Copied ✓",
+    sup_eyebrow: "Support & Feedback",
+    sup_title: "Found a bug or need help?",
+    sup_desc: "Report bugs, hardware compatibility issues, or send suggestions directly via email or GitHub Issues.",
+    sup_issues: "GitHub Issues",
     footer_text: "Minimalism built on Arch Linux & KDE Plasma 6",
     footer_host: "Open Source · GitHub"
   }

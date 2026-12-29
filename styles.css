@@ -625,6 +625,48 @@ p code {
   border-color: var(--border-strong);
 }
 
+/* Support */
+.support-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 30px 32px;
+}
+
+.support-info {
+  max-width: 480px;
+}
+
+.support-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--white);
+}
+
+.support-desc {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.support-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.support-actions .copy-btn {
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
 /* Footer */
 .footer {
   padding: 40px 24px 56px;
@@ -637,6 +679,23 @@ p code {
   gap: 12px;
   font-size: 13px;
   color: var(--subtle);
+}
+
+.footer-right {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-link {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--white);
 }
 
 /* Lightbox & Modal */

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -47,6 +47,7 @@
         <a href="#preview" data-i18n="nav_preview">Interface</a>
         <a href="#specs" data-i18n="nav_specs">Specs</a>
         <a href="#download" data-i18n="nav_download">Download</a>
+        <a href="#support" data-i18n="nav_support">Support</a>
         <a href="https://github.com/sleetos/sleetos" target="_blank" rel="noopener" data-i18n="nav_source">Source Code</a>
       </div>
 
@@ -271,6 +272,24 @@ sha256sum SleetOS-2.9.1-x86_64.iso</pre>
         </div>
       </div>
     </section>
+
+    <!-- Support & Bug Reports -->
+    <section id="support" class="section container reveal">
+      <div class="card support-card">
+        <div class="support-info">
+          <p class="eyebrow" data-i18n="sup_eyebrow">Support &amp; Feedback</p>
+          <h2 class="support-title" data-i18n="sup_title">Found a bug or need help?</h2>
+          <p class="support-desc" data-i18n="sup_desc">
+            Report bugs, hardware compatibility issues, or send suggestions directly via email or GitHub Issues.
+          </p>
+        </div>
+        <div class="support-actions">
+          <a href="mailto:sleetos.support@gmail.com" class="btn btn-white mono">sleetos.support@gmail.com</a>
+          <button class="btn btn-ghost copy-btn" data-copy="sleetos.support@gmail.com" type="button" data-i18n="copy">Copy</button>
+          <a href="https://github.com/sleetos/sleetos/issues" target="_blank" rel="noopener" class="btn btn-ghost" data-i18n="sup_issues">GitHub Issues</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer container">
@@ -280,7 +299,9 @@ sha256sum SleetOS-2.9.1-x86_64.iso</pre>
       <span data-i18n="footer_text">Minimalism built on Arch Linux &amp; KDE Plasma 6</span>
     </div>
     <div class="footer-right">
-      <a href="https://github.com/sleetos/sleetos" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;" data-i18n="footer_host">Open Source · GitHub</a>
+      <a href="mailto:sleetos.support@gmail.com" class="footer-link mono">sleetos.support@gmail.com</a>
+      <span class="sep">·</span>
+      <a href="https://github.com/sleetos/sleetos" target="_blank" rel="noopener" class="footer-link" data-i18n="footer_host">Open Source · GitHub</a>
     </div>
   </footer>
 
@@ -290,6 +311,6 @@ sha256sum SleetOS-2.9.1-x86_64.iso</pre>
     <img id="lightbox-img" src="" alt="SleetOS Fullscreen Preview" />
   </div>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
